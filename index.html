@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Art & Design Competitions — Delhi / India 2026</title>
+  <style>
+    :root { --bg:#f6f8fb; --card:#ffffff; --border:#e3e7ef; --muted:#5f6b7a; --fg:#1f2937; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.5; }
+    header { border-bottom:1px solid var(--border); padding:24px 24px 18px; background:linear-gradient(180deg,rgba(122,162,247,0.08),transparent 60%); }
+    header h1 { margin:0 0 6px; font-size:28px; font-weight:700; color:#1e293b; }
+    header p { margin:0; color:var(--muted); }
+    .container { max-width:1240px; margin:0 auto; padding:22px 18px 40px; }
+    .meta { display:flex; gap:18px; flex-wrap:wrap; margin-top:14px; }
+    .pill { display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:999px; background:white; border:1px solid var(--border); color:var(--muted); font-size:13px; }
+    .pill strong { color:var(--fg); font-weight:600; }
+    table { width:100%; border-collapse:collapse; background:var(--card); border-radius:14px; overflow:hidden; border:1px solid var(--border); margin-top:8px; }
+    thead th { background:#f1f5f9; color:#334155; font-weight:600; font-size:13px; padding:12px 14px; text-align:left; border-bottom:1px solid var(--border); white-space:nowrap; }
+    tbody td { padding:12px 14px; border-bottom:1px solid var(--border); font-size:14px; vertical-align:top; }
+    tbody tr:hover { background:#f8fafc; }
+    tbody tr:last-child td { border-bottom:none; }
+    .name { font-weight:600; color:#0f172a; }
+    .tag { display:inline-block; padding:3px 8px; border-radius:999px; background:#eef2ff; color:#3730a3; font-size:12px; font-weight:500; border:1px solid #e0e7ff; white-space:nowrap; }
+    .tag.nov { background:#fdf2f8; color:#86198f; border-color:#fbcfe8; }
+    .tag.dec { background:#fff7ed; color:#9a3412; border-color:#fed7aa; }
+    .tag.open { background:#f0fdf4; color:#166534; border-color:#bbf7d0; }
+    .tag.paid { background:#fff1f2; color:#9f1239; border-color:#fecdd3; }
+    a.link { color:#2563eb; text-decoration:none; font-weight:500; word-break:break-all; }
+    a.link:hover { text-decoration:underline; }
+    .section-title { margin-top:28px; margin-bottom:6px; font-size:18px; font-weight:700; color:#1e293b; }
+    .note { margin-top:18px; color:var(--muted); font-size:13px; }
+    .pick-btn { background:none; border:1px solid var(--border); border-radius:999px; padding:4px 10px; cursor:pointer; font-size:14px; transition:all .15s; color:var(--muted); }
+    .pick-btn.picked { background:#fef3c7; border-color:#fcd34d; color:#92400e; }
+    .pick-btn:hover { border-color:#fcd34d; color:#92400e; }
+    .picks-list { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; min-height:60px; }
+    .picks-list .empty { color:var(--muted); font-style:italic; text-align:center; padding:20px 0; }
+    .pick-item { display:flex; align-items:center; justify-content:space-between; padding:10px 0; border-bottom:1px solid var(--border); }
+    .pick-item:last-child { border-bottom:none; }
+    .pick-item .name { font-weight:600; color:#0f172a; }
+    .pick-item .dates { font-size:12px; color:var(--muted); }
+    .pick-item a { color:#2563eb; text-decoration:none; font-size:13px; }
+    .remove-btn { background:none; border:none; cursor:pointer; color:#ef4444; font-size:18px; padding:0 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Free Art & Design Competitions — Delhi / India</h1>
+      <p>Open now or upcoming, with free entry, cash prizes or real perks. Curated for artists, interior designers and architects.</p>
+      <div class="meta">
+        <div class="pill"><strong>Updated:</strong> 30 Nov 2026</div>
+        <div class="pill"><strong>Location:</strong> Delhi / NCR + Online</div>
+        <div class="pill"><strong>Entry:</strong> Free unless marked Paid</div>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+
+    <div class="section-title">Free Entry — Open Now / Upcoming</div>
+    <table>
+      <thead>
+        <tr><th>Competition Name</th><th>Category</th><th>Deadline</th><th>Mode</th><th>Fee</th><th>Prize / Perks</th><th>Website Link</th><th>My Pick</th></tr>
+      </thead>
+      <tbody id="free-tbody">
+        <tr data-name="Samarth Bharat — Viksit Bharat Painting Contest" data-reg="Open now" data-sub="31 Dec 2026" data-url="https://mygov.in/task/painting-contest-samarth-bharat-viksit-bharat">
+          <td class="name">Samarth Bharat — Viksit Bharat Painting Contest</td>
+          <td><span class="tag">Painting / Art</span></td>
+          <td><span class="tag dec">31 Dec 2026</span></td>
+          <td><span class="tag">Online + Delhi</span></td>
+          <td><span class="tag open">Free</span></td>
+          <td>₹15,000 × 3 winners, ₹5,000 × 10 consolation; top 100 invited to Republic Day Parade at Kartavya Path, Delhi</td>
+          <td><a class="link" href="https://mygov.in/task/painting-contest-samarth-bharat-viksit-bharat" target="_blank" rel="noreferrer">https://mygov.in/task/... </a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+        <tr data-name="Art for Awareness — Mountains Give Us Life" data-reg="Open now" data-sub="4 Dec 2026" data-url="https://artforawareness.art">
+          <td class="name">Art for Awareness — Mountains Give Us Life</td>
+          <td><span class="tag">Drawing / Painting</span></td>
+          <td><span class="tag dec">4 Dec 2026</span></td>
+          <td><span class="tag">Online</span></td>
+          <td><span class="tag open">Free</span></td>
+          <td>Certificate for every participant, gifts for winners in 28 categories, online gallery feature. Results 8 Dec 2026.</td>
+          <td><a class="link" href="https://artforawareness.art" target="_blank" rel="noreferrer">https://artforawareness.art</a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+        <tr data-name="Artpic — Monthly Free Art Competitions" data-reg="Open now" data-sub="Monthly" data-url="https://artpic.in/artpic-competitions">
+          <td class="name">Artpic — Monthly Free Art Competitions</td>
+          <td><span class="tag">Art (all styles)</span></td>
+          <td><span class="tag open">Monthly</span></td>
+          <td><span class="tag">Online</span></td>
+          <td><span class="tag open">Free</span></td>
+          <td>Certificates for everyone, gallery feature. Low stakes, quick turnaround.</td>
+          <td><a class="link" href="https://artpic.in/artpic-competitions" target="_blank" rel="noreferrer">https://artpic.in/artpic-competitions</a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+        <tr data-name="Deck the Pixels — Google × Adobe AI Design Challenge" data-reg="Open now" data-sub="8 Dec 2026" data-url="https://internshala.com/competitions/deck-the-pixels-google-design-challenge-2026/">
+          <td class="name">Deck the Pixels — Google × Adobe AI Design Challenge</td>
+          <td><span class="tag">Digital / AI Design</span></td>
+          <td><span class="tag dec">8 Dec 2026</span></td>
+          <td><span class="tag">Online</span></td>
+          <td><span class="tag open">Free</span></td>
+          <td>US$25,000 pool: $8,000 1st, $5,000 2nd, $3,000 3rd, plus category awards. Winners ~23 Jan 2027.</td>
+          <td><a class="link" href="https://internshala.com/competitions/deck-the-pixels-google-design-challenge-2026/" target="_blank" rel="noreferrer">https://internshala.com/competitions/deck-the-pixels... </a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+        <tr data-name="The Wise Owl Visual Art Awards 2027" data-reg="Open now" data-sub="15 Dec 2026" data-url="https://thewiseowl.art/the-wise-owl-visual-art-awards">
+          <td class="name">The Wise Owl Visual Art Awards 2027</td>
+          <td><span class="tag">2D Fine Art</span></td>
+          <td><span class="tag dec">15 Dec 2026</span></td>
+          <td><span class="tag">Online submit</span></td>
+          <td><span class="tag open">Free</span></td>
+          <td>₹25,000 cash + plaque + magazine feature for winner. 40–50 shortlisted works exhibited in Chandigarh, Feb 2027.</td>
+          <td><a class="link" href="https://thewiseowl.art/the-wise-owl-visual-art-awards" target="_blank" rel="noreferrer">https://thewiseowl.art/the-wise-owl-visual-art-awards</a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="section-title">Delhi — On Now (visit / network, not competitions)</div>
+    <table>
+      <thead>
+        <tr><th>Event / Exhibition</th><th>Category</th><th>Dates</th><th>Venue</th><th>Entry</th><th>Website Link</th><th>My Pick</th></tr>
+      </thead>
+      <tbody id="delhi-tbody">
+        <tr data-name="IAADB 2026 — India Art, Architecture & Design Biennale" data-reg="Open now" data-sub="21 Mar 2027" data-url="https://culture.gov.in/iaadb2026">
+          <td class="name">IAADB 2026 — India Art, Architecture &amp; Design Biennale</td>
+          <td><span class="tag">Art + Architecture + Design</span></td>
+          <td><span class="tag open">4 Dec 2026 – 21 Mar 2027</span></td>
+          <td>Heritage sites across Delhi (Red Fort, Purana Qila, IGNCA, NGMA)</td>
+          <td><span class="tag open">Free</span></td>
+          <td><a class="link" href="https://culture.gov.in/iaadb2026" target="_blank" rel="noreferrer">https://culture.gov.in/iaadb2026</a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+        <tr data-name="99th Annual All India Art Exhibition — AIFACS" data-reg="—" data-sub="23 Dec 2026" data-url="https://aifacs.org.in/news_list.php">
+          <td class="name">99th Annual All India Art Exhibition — AIFACS</td>
+          <td><span class="tag">Visual Art</span></td>
+          <td><span class="tag dec">1 – 23 Dec 2026</span></td>
+          <td>AIFACS, Rafi Marg, New Delhi</td>
+          <td><span class="tag open">Free</span></td>
+          <td><a class="link" href="https://aifacs.org.in/news_list.php" target="_blank" rel="noreferrer">https://aifacs.org.in/news_list.php</a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+        <tr data-name="In-Rhythm: Bice Lazzari & Nasreen Mohamedi — KNMA" data-reg="—" data-sub="22 Dec 2026" data-url="https://knma.in">
+          <td class="name">In-Rhythm: Bice Lazzari &amp; Nasreen Mohamedi — KNMA</td>
+          <td><span class="tag">Modern Art</span></td>
+          <td><span class="tag dec">Until 22 Dec 2026</span></td>
+          <td>Kiran Nadar Museum of Art, Saket, Delhi</td>
+          <td><span class="tag open">Free</span></td>
+          <td><a class="link" href="https://knma.in" target="_blank" rel="noreferrer">https://knma.in</a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+        <tr data-name="Arthshila Delhi — Textile / Migration Show" data-reg="—" data-sub="17 Jan 2027" data-url="https://arthshila.org">
+          <td class="name">Arthshila Delhi — Textile / Migration Show</td>
+          <td><span class="tag">Textile / Craft</span></td>
+          <td><span class="tag dec">Until 17 Jan 2027</span></td>
+          <td>Arthshila Delhi, Okhla Phase II</td>
+          <td><span class="tag open">Free</span></td>
+          <td><a class="link" href="https://arthshila.org" target="_blank" rel="noreferrer">https://arthshila.org</a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="section-title">Paid, but Relevant (optional)</div>
+    <table>
+      <thead>
+        <tr><th>Competition Name</th><th>Category</th><th>Deadline</th><th>Mode</th><th>Fee</th><th>Prize / Perks</th><th>Website Link</th><th>My Pick</th></tr>
+      </thead>
+      <tbody id="paid-tbody">
+        <tr data-name="SIDCA 2027 — Society Interiors Design Competition" data-reg="21 Dec 2026" data-sub="As per brief" data-url="https://societyinteriorsdesign.com/sidca-2027">
+          <td class="name">SIDCA 2027 — Society Interiors Design Competition</td>
+          <td><span class="tag">Interior Design / Architecture / Visual Arts</span></td>
+          <td><span class="tag dec">21 Dec 2026</span></td>
+          <td><span class="tag">Online</span></td>
+          <td><span class="tag paid">₹2,500 / head</span></td>
+          <td>Medals, trophies, certificates, internships with design firms, national recognition. 24th edition, 1,000+ colleges.</td>
+          <td><a class="link" href="https://societyinteriorsdesign.com/sidca-2027" target="_blank" rel="noreferrer">https://societyinteriorsdesign.com/sidca-2027</a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+        <tr data-name="National Art Competition — Student Edition (Aarts Maestro)" data-reg="15 Dec 2026" data-sub="31 Dec 2026" data-url="https://internshala.com/competitions/national-art-competition-student-edition-2026/">
+          <td class="name">National Art Competition — Student Edition (Aarts Maestro)</td>
+          <td><span class="tag">Painting / Drawing</span></td>
+          <td><span class="tag dec">15 Dec 2026</span></td>
+          <td><span class="tag">Online</span></td>
+          <td><span class="tag paid">₹725 + GST</span></td>
+          <td>₹4,000 / ₹3,000 / ₹2,000 (Youth 18–22), medals, certificates, mentorship, portfolio showcase. Age 7–22 only.</td>
+          <td><a class="link" href="https://internshala.com/competitions/national-art-competition-student-edition-2026/" target="_blank" rel="noreferrer">https://internshala.com/competitions/... </a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+        <tr data-name="Global Gallery — National Art Competition" data-reg="30 Dec 2026" data-sub="As per portal" data-url="https://globalgalleryart.com">
+          <td class="name">Global Gallery — National Art Competition</td>
+          <td><span class="tag">Art / Painting</span></td>
+          <td><span class="tag dec">30 Dec 2026</span></td>
+          <td><span class="tag">Online</span></td>
+          <td><span class="tag paid">₹99 / artwork</span></td>
+          <td>1st prize ₹4,000 (may rise to ₹25,000), 2nd up to ₹15,000, 3rd up to ₹5,000 + medal &amp; hard-copy certificate.</td>
+          <td><a class="link" href="https://globalgalleryart.com" target="_blank" rel="noreferrer">https://globalgalleryart.com</a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+        <tr data-name="Famous Artist Award 2026 — Famous Art Gallery" data-reg="31 Dec 2026" data-sub="31 Dec 2026" data-url="https://famousartgallery.org">
+          <td class="name">Famous Artist Award 2026 — Famous Art Gallery</td>
+          <td><span class="tag">Art / Painting / Craft</span></td>
+          <td><span class="tag dec">31 Dec 2026</span></td>
+          <td><span class="tag">100% Online</span></td>
+          <td><span class="tag paid">₹199 / artwork</span></td>
+          <td>₹1 lakh+ prize pool across 4 age groups: ₹5,000 / ₹3,000 / ₹2,000 + 10 × ₹1,000 excellence awards. Results 26 Jan 2027.</td>
+          <td><a class="link" href="https://famousartgallery.org" target="_blank" rel="noreferrer">https://famousartgallery.org</a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+        <tr data-name="KALA AUR KALAKAR — All India Painting Competition" data-reg="31 Dec 2026" data-sub="31 Dec 2026" data-url="https://artnculture.org/events/all-india-painting-competition/all-india-painting-competition-kala-aur-kalakar.html">
+          <td class="name">KALA AUR KALAKAR — All India Painting Competition</td>
+          <td><span class="tag">Painting</span></td>
+          <td><span class="tag dec">31 Dec 2026</span></td>
+          <td><span class="tag">Online</span></td>
+          <td><span class="tag paid">₹350 (1st artwork)</span></td>
+          <td>₹21,000 / ₹11,000 / ₹5,100 + trophies; top 30 get a free national group exhibition. Results 21 Feb 2027.</td>
+          <td><a class="link" href="https://artnculture.org/events/all-india-painting-competition/all-india-painting-competition-kala-aur-kalakar.html" target="_blank" rel="noreferrer">https://artnculture.org/events/... </a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+        <tr data-name="The Earth We Share — Art Competition 2026" data-reg="15 Dec 2026" data-sub="31 Dec 2026" data-url="https://internshala.com/competitions/the-earth-we-share-art-competition-2026">
+          <td class="name">The Earth We Share — Art Competition 2026</td>
+          <td><span class="tag">Painting / Drawing</span></td>
+          <td><span class="tag dec">15 Dec 2026</span></td>
+          <td><span class="tag">Online</span></td>
+          <td><span class="tag paid">₹725 + GST</span></td>
+          <td>₹4,000 / ₹3,000 / ₹2,000 (Youth 18–22), medals, certificates, mentorship. Environment theme.</td>
+          <td><a class="link" href="https://internshala.com/competitions/the-earth-we-share-art-competition-2026" target="_blank" rel="noreferrer">https://internshala.com/competitions/the-earth-we-share... </a></td>
+          <td><button class="pick-btn" onclick="togglePick(this)">★</button></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="section-title" id="picks-section">My Picks</div>
+    <div class="picks-list" id="picks-list">
+      <div class="empty" id="picks-empty">No picks yet. Click ★ on any competition to save it here.</div>
+    </div>
+
+    <p class="note">All entries above are still open for December 2026 or later. Verify dates and fees on the official page before applying.</p>
+  </main>
+
+  <script>
+    const STORAGE_KEY = 'delhi_free_comp_picks';
+    function getPicks(){ try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); } catch(e){ return []; } }
+    function savePicks(p){ localStorage.setItem(STORAGE_KEY, JSON.stringify(p)); }
+    function renderPicks(){
+      const picks=getPicks(), list=document.getElementById('picks-list'), empty=document.getElementById('picks-empty');
+      if(picks.length===0){ empty.style.display='block'; list.querySelectorAll('.pick-item').forEach(el=>el.remove()); return; }
+      empty.style.display='none'; list.querySelectorAll('.pick-item').forEach(el=>el.remove());
+      picks.forEach(p=>{ const item=document.createElement('div'); item.className='pick-item';
+        item.innerHTML=`<div><div class="name">${escapeHtml(p.name)}</div><div class="dates">Reg: ${escapeHtml(p.reg)} &nbsp;|&nbsp; Deadline: ${escapeHtml(p.sub)}</div><a href="${escapeAttr(p.url)}" target="_blank" rel="noreferrer">${escapeHtml(p.url)}</a></div><button class="remove-btn" onclick="removePick('${escapeAttr(p.name)}')" title="Remove">×</button>`;
+        list.appendChild(item); });
+    }
+    function escapeHtml(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
+    function escapeAttr(s){ return s.replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+    function togglePick(btn){
+      const row=btn.closest('tr'), name=row.dataset.name, reg=row.dataset.reg, sub=row.dataset.sub, url=row.dataset.url;
+      let picks=getPicks(); const i=picks.findIndex(p=>p.name===name);
+      if(i>=0){ picks.splice(i,1); btn.classList.remove('picked'); } else { picks.push({name,reg,sub,url}); btn.classList.add('picked'); }
+      savePicks(picks); renderPicks();
+    }
+    function removePick(name){ let picks=getPicks().filter(p=>p.name!==name); savePicks(picks); document.querySelectorAll('tr[data-name]').forEach(r=>{ if(r.dataset.name===name){ const b=r.querySelector('.pick-btn'); if(b) b.classList.remove('picked'); } }); renderPicks(); }
+    function initPicks(){ const picked=new Set(getPicks().map(p=>p.name)); document.querySelectorAll('tr[data-name]').forEach(r=>{ const b=r.querySelector('.pick-btn'); if(b && picked.has(r.dataset.name)) b.classList.add('picked'); }); renderPicks(); }
+    document.addEventListener('DOMContentLoaded', initPicks);
+  </script>
+</body>
+</html>
